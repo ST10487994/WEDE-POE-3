@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WHISK & CRUMB - Contact Us</title>
+    <meta name="description" content="Contact WHISK & CRUMB for orders, enquiries, or general messages. Fill out the form or reach us directly.">
+    <meta name="keywords" content="Contact, WHISK & CRUMB, Bakery, Orders, Enquiries, Messages">
+    <meta name="author" content="WHISK & CRUMB">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+
+<header>
+    <div class="header-container">
+        <img src="_images/WhatsApp Image 2025-08-25 at 20.16.10_14f21675.jpg" alt="WHISK & CRUMB" class="logo" aria-hidden="true">
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><span class="active-page">Contact</span></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main class="fade-on-scroll">
+
+    <!-- Hero Image -->
+    <section class="hero fade-on-scroll">
+        <img src="_images/025c955c-26f1-4d05-9602-178367170317.jpg" alt="Our Bakery" class="hero-image">
+        <h1 class="hero-title">We’d Love to Hear From You</h1>
+        <p class="hero-subtitle">Send us a message, ask about an order, or just say hello!</p>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="contact-form-section fade-on-scroll">
+        <h2>Send Us a Message</h2>
+        <form id="contactForm" action="mailto:info@whiskcrumb.co.za" method="post" enctype="text/plain">
+            <div class="form-group">
+                <label for="name">Full Name <span class="required">*</span></label>
+                <input type="text" id="name" name="name" placeholder="Your full name" required minlength="3">
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email <span class="required">*</span></label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="+27 123 456 7890" pattern="^\+?\d{10,15}$">
+            </div>
+
+            <div class="form-group">
+                <label for="messageType">Type of Message <span class="required">*</span></label>
+                <select id="messageType" name="messageType" required>
+                    <option value="">Select type</option>
+                    <option value="general">General Inquiry</option>
+                    <option value="order">Order Inquiry</option>
+                    <option value="feedback">Feedback</option>
+                    <option value="complaint">Complaint</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Message <span class="required">*</span></label>
+                <textarea id="message" name="message" placeholder="Write your message here..." required minlength="10" rows="6"></textarea>
+            </div>
+
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Contact Info Cards -->
+    <section class="contact-info-grid fade-on-scroll">
+        <div class="contact-card">
+            <h3>📍 Address</h3>
+            <p>123 Bakery Street, Johannesburg, South Africa</p>
+        </div>
+        <div class="contact-card">
+            <h3>📞 Phone</h3>
+            <p>+27 12 345 6789</p>
+        </div>
+        <div class="contact-card">
+            <h3>📧 Email</h3>
+            <p>info@whiskcrumb.co.za</p>
+        </div>
+        <div class="contact-card">
+            <h3>📸 Instagram</h3>
+            <p>@whiskcrumb</p>
+        </div>
+    </section>
+
+    <!-- Map -->
+    <section class="location-map fade-on-scroll">
+        <h2>Find Us Here</h2>
+        <iframe
+            src="https://www.google.com/maps/embed?pb=YOUR_GOOGLE_MAP_EMBED_URL&hl=en"
+            width="100%"
+            height="450"
+            style="border:0; border-radius:12px;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </section>
+
+</main>
+
+<footer class="fade-on-scroll">
+    <p>&copy; 2025 WHISK & CRUMB. All rights reserved.</p>
+</footer>
+
+<script>
+    // ===== Client-side Validation + AJAX Submission =====
+    const form = document.getElementById('contactForm');
+
+    form.addEventListener('submit', function(e) {
+        e.preventDefault();
+
+        const name = document.getElementById('name').value.trim();
+        const email = document.getElementById('email').value.trim();
+        const phone = document.getElementById('phone').value.trim();
+        const messageType = document.getElementById('messageType').value;
+        const message = document.getElementById('message').value.trim();
+
+        if(name.length < 3) return Swal.fire('Error', 'Name must be at least 3 characters', 'error');
+        if(!email.includes('@')) return Swal.fire('Error', 'Please enter a valid email', 'error');
+        if(!messageType) return Swal.fire('Error', 'Please select a message type', 'error');
+        if(message.length < 10) return Swal.fire('Error', 'Message must be at least 10 characters', 'error');
+
+        const emailBody = {
+            name, email, phone, messageType, message
+        };
+
+        fetch('https://formsubmit.co/ajax/info@whiskcrumb.co.za', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+            body: JSON.stringify(emailBody)
+        })
+        .then(res => res.json())
+        .then(data => {
+            Swal.fire('Success!', 'Your message has been sent.', 'success');
+            form.reset();
+        })
+        .catch(err => Swal.fire('Error', 'Something went wrong. Please try again.', 'error'));
+    });
+</script>
+
+</body>
+</html>

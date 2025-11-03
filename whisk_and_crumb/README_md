@@ -1,0 +1,163 @@
+#1. PROJECT TITLE
+Whisk & Crumb Website project.
+
+#2. STUDENT INFORMATION
+Student names: Nolwazi Buhle
+Student number: ST10487994
+
+#3. PROJECT OVERVIEW
+The Whisk & Crumb website project aims to create a simple, elegant online presence for a small-batch bakery. It includes planning and setup, basic HTML structure for all pages, placeholder sections for images and logos, and navigation between pages. The project is currently at its initial development stage.
+
+
+#4. Website Goals and Objectives
+Goals & Objectives
+•Make it easier for people to find us online.
+•Let customers view our treats and place orders from anywhere.
+•Collect customer info for email updates and special offers.
+•Share stories, recipes, and updates via a blog.
+
+#5. Key Features and Functionality
+•A warm and welcoming homepage with a slideshow of baked goodies.
+•A product catalogue with categories like cupcakes, celebration cakes, cookies, and seasonal specials.
+•A custom order form where customers can request personalised cakes or themed treats.
+•An About Us page telling the story of the two friends behind the bakery.
+•A Contact page with a form, map, and WhatsApp chat integration.
+•Links to Instagram, Facebook, and TikTok.
+
+#6  Timelines & Milestones
+Submit this proposal :7 August 2025
+Create Design/ Wireframes :14 August 2025
+Start Development :15 August 2025
+Finish Basic Website Setup :30 August 2025
+Test & Make Final Adjustment :5 September 2025
+Website Goes Lives :20 September
+
+
+Part 1 Details
+This submission outlines the initial groundwork of the project, including:
+	•	Planning and setting up the project.
+	•	Creating the basic HTML structure for all pages.
+	•	Adding placeholder areas for the logo, images, and video.
+	•	Implementing basic navigation between pages.
+
+Sitemap
+<img src="_private/sitemap.jpg"alt="sitemap image">
+<img src="_private/sitemap (continued).jpg"alt="sitemap (continued) image">
+
+
+
+
+#7. References
+•Canva. (2025). Canva [online design tool]. Available at: https://www.canva.com (Accessed: 29 September 2025).
+The site map and logo were designed using Canva (2025).
+
+•HostAfrica. (2025). How much does a website cost in South Africa? [online] Available at: https://hostafrica.co.za/blog/websites/website-basics/how-much-does-a-website-cost-in-south-africa/ (Accessed: 7 August 2025).
+	
+•Microsoft. (2025). Visual Studio Code [code editor]. Available at: https://code-visualstudio.com (Accessed: 29 September 2025).
+
+•New Perspective Design. (2025). What is the cost of creating a website in South Africa [2025]? [online] Available at: https://www.newperspectivestudio.co.za/wp/what-is-the-cost-of-creating-a-website-in-south-africa/ (Accessed: 7 August 2025).
+
+•Pinterest. (n.d.). Images sourced from Pinterest. Available at: https://www.pinterest.com (Accessed: 25 August 2025).
+
+•Web Partner. (n.d.). How much does a website cost per month in South Africa? [online] Available at: https://www.webpartner.co.za/blog/how-much-does-a-website-cost-per-month-in-south-africa/ (Accessed: 7 August 2025).
+
+OpenAI, 2025. ChatGPT (GPT-5) [Large language model]. [online] Available at: https://chat.openai.com/ [Accessed 3 Nov. 2025].(used for styling only)(POE 3)
+
+
+
+Whisk & Crumb Website Proposal – Change Log
+
+This change log outlines all the improvements made to the original website proposal based on the lecturer’s feedback. Each section has been refined to ensure the project meets the marking rubric and reflects a realistic, detailed, and professional approach.
+
+
+
+1. Website Features and Functionality
+Previous Issue:
+The proposed features and functionalities were vague and incomplete. Each webpage needed to be expanded to include specific, clear details.
+
+What Was Changed:
+I revised every page (Home, About, Products, Gallery, and Contact Us) to clearly describe all the features and functionalities that will appear on each page.
+•Added consistent logo, top navigation, and footer across all pages.
+•Expanded the Home Page to include a hero section, featured products, “Our Story” teaser, and location info.
+•The About Page now includes the business story, mission, vision, “What We Do,” and “Why Choose Us.”
+•The Products Page now lists categories, prices, and added browsing options.
+•The Gallery Page includes visual display features such as categories, hover effects, and clickable images, even though actual images were not copied.
+•The Contact Page now includes a Google Form, Google Map, social links, and full contact details.
+
+
+2. Budget Estimation
+Previous Issue:
+The original budget was vague and unrealistic. It didn’t break down the specific costs for each activity involved in developing the website.
+
+What Was Changed:
+I created a detailed, realistic budget that allocates funds to each major activity, including:
+•Website design,
+•Prototype and sitemap creation,
+•Content writing and image sourcing,
+•Domain purchase, hosting, and maintenance.
+I also adjusted the prices to reflect realistic South African small-business costs.
+
+Final Budget Total: ± R11,200
+
+
+3. Project Timeline and Milestones
+Previous Issue:
+The initial timeline lacked detail, clear dates, and visible subtasks. It was also not presented in the required Gantt Chart format.
+
+What Was Changed:
+I expanded the timeline to include all project phases across POE Part 1, 2, and 3.
+•Each main task was broken down into subtasks, e.g., “Coding the Website” was divided into coding each individual page.
+•Added specific dates (day, month, and year) instead of just weeks.
+•Structured the timeline into three clear phases:
+•Part 1: Research & Planning
+•Part 2: Design & Development
+•Part 3: Launch & Evaluation
+A visual Gantt Chart will also be added to visually represent the timeline and progress milestones.
+
+
+4. Sitemap
+
+Previous Issue:
+The original sitemap lacked structure and hierarchy.
+
+What Was Changed:
+The sitemap was revised to show clear hierarchy from the Home Page as the main page to the secondary pages (About, Products, Gallery, and Contact Us).
+•Ensured that consistent elements like the logo and navigation bar appear across all pages.
+•Listed the content order for each page, showing how the information flows.
+
+
+5. HTML Structure and Layout
+
+Previous Issue:
+The original structure did not follow correct HTML5 semantic layout.
+
+What Was Changed:
+I updated the HTML plan to include the main structural tags — , , and  — across all pages.
+•Replaced unnecessary <div> tags with  and  where appropriate.
+•Ensured logical organisation of content on each page.
+
+
+6. References
+
+Previous Issue:
+References were incomplete and not formatted in Harvard Anglia style.
+
+What Was Changed:
+I improved the reference list by including all sources used for research, sitemap creation, and wireframing (such as Canva and Pinterest).
+•Reformatted all references in Harvard Anglia style.
+•Removed numbering and bullet points.
+•Listed references alphabetically.
+
+Screenshots
+![alt text](<Screenshot 2025-09-29 182236.png>)
+![alt text](<Screenshot 2025-09-29 192912.png>)
+
+
+Date: 2025.11.03 POE 3
+•Navigation Bar: Fixed so it looks consistent and elegant on all pages, with nice spacing, hover effects, and brand colors.
+•Hero Section: Added a welcoming banner image with heading and subtle fade-in animation.
+•Contact Form: Combined old and new versions. Collects name, email, phone, message type, and full message. Added HTML5 and JavaScript validation with clear error messages and AJAX submission for a smooth experience.
+•Map Section: Embedded Google Map showing bakery location, fully responsive.
+•Responsive Design: Works well on tablets and mobile devices; forms, images, and navigation adapt nicely.
+•Overall Style: Maintains WHISK & CRUMB’s elegant pastel mint, soft gold, and chocolate brown theme with rounded sections and soft shadows for a premium feel.
+

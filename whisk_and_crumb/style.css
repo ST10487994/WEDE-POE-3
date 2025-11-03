@@ -1,0 +1,202 @@
+
+
+h1 { font-size: 2.5rem; }
+h2 { font-size: 2rem; }
+h3 { font-size: 1.5rem; }
+
+p {
+    font-size: 1.1rem;
+    max-width: 700px;
+    margin: 0 auto 1.5rem auto;
+    text-align: center;
+}
+
+/* ===== HEADER ===== */
+header {
+    background-color: #FDEAE6; /* pastel pink */
+    padding: 1.5rem 2rem;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    height: 80px;
+    width: auto;
+}
+
+nav ul {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+    margin-top: 1rem;
+}
+
+nav ul li a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #4b3b33; /* deep brown */
+    font-size: 1.125rem;
+    padding-bottom: 5px;
+    border-bottom: 2px solid transparent;
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+}
+
+nav ul li a:hover,
+nav ul li a:focus {
+    color: #F6C88B; /* soft gold */
+    border-bottom: 2px solid #F6C88B;
+}
+
+/* ===== HERO SECTION ===== */
+.hero {
+    text-align: center;
+    padding: 4rem 1rem;
+    background: linear-gradient(rgba(243, 248, 246, 0.7), rgba(243, 248, 246, 0.7)), url('_images/d77e5471-3b97-4856-aa13-9ee98048f09c.jpeg') no-repeat center/cover;
+    color: #3b2c28;
+    opacity: 0;
+    animation: fadeIn 1.5s ease forwards;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.3rem;
+    margin-bottom: 2rem;
+}
+
+/* ===== BUTTONS / CTA ===== */
+button, .cta-btn {
+    background-color: #F6C88B; /* soft gold */
+    color: #4b3b33;
+    border: none;
+    padding: 0.8rem 1.6rem;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+    text-decoration: none;
+}
+
+button:hover, .cta-btn:hover {
+    background-color: #FDEAE6;
+    transform: scale(1.05);
+}
+
+/* ===== SECTIONS ===== */
+.bestsellers, .our-story, .from-our-kitchen, .visit-us {
+    max-width: 1100px;
+    margin: 3rem auto;
+    padding: 0 1rem;
+    text-align: center;
+}
+
+.bestsellers h2, .our-story h2, .from-our-kitchen h2, .visit-us h2 {
+    margin-bottom: 1.5rem;
+}
+
+/* ===== BESTSELLERS & PRODUCTS ===== */
+.bestsellers article,
+.product-card {
+    display: inline-block;
+    margin: 1rem;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.bestsellers article:hover,
+.product-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.bestsellers img,
+.product-card img {
+    width: 200px;
+    height: auto;
+    display: block;
+}
+
+/* ===== FROM OUR KITCHEN GALLERY ===== */
+.from-our-kitchen img {
+    width: 30%;
+    margin: 0.5rem;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.from-our-kitchen img:hover {
+    transform: scale(1.05);
+}
+
+/* ===== FOOTER ===== */
+footer {
+    text-align: center;
+    padding: 2rem 1rem;
+    background: #fff;
+    box-shadow: 0 -2px 4px rgba(0,0,0,0.05);
+}
+
+/* ===== ANIMATIONS ===== */
+@keyframes fadeIn {
+    to { opacity: 1; }
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1024px) {
+    .from-our-kitchen img { width: 45%; }
+    .bestsellers img, .product-card img { width: 180px; }
+}
+
+@media (max-width: 768px) {
+    .hero h1 { font-size: 2rem; }
+    .hero p { font-size: 1rem; }
+    .from-our-kitchen img { width: 80%; }
+    .bestsellers img, .product-card img { width: 150px; }
+    .header-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+    nav ul {
+        flex-direction: column;
+        gap: 1rem;
+    }
+}
+
+/* ===== PRODUCT FILTER BUTTONS ===== */
+.product-filters {
+    text-align: center;
+    margin: 2rem 0;
+}
+
+.product-filters button {
+    background: none;
+    border: none;
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.product-filters button:hover,
+.product-filters button.active {
+    border-bottom: 2px solid #F6C88B;
+    color: #F6C88B;
+}
+  
